@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 32" width="100%" fill="none">
   <defs>
     <linearGradient id="div-grad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#D7E6D3" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#B5CEAF" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#87AA83" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#B5CEAF" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#D7E6D3" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C8DCC3" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#A9C4A4" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#7FA17B" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#A9C4A4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C8DCC3" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="div-pulse" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#87AA83" stop-opacity="0"/>
