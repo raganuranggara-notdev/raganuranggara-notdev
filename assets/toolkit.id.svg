@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 226" width="100%" fill="none">
+  <defs>
+    <linearGradient id="tool-bg-id" x1="0" y1="0" x2="1000" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FBF6"/>
+      <stop offset="100%" stop-color="#EDF4E9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="224" rx="20" fill="url(#tool-bg-id)" stroke="#C6DBC0" stroke-width="1.4"/>
+
+  <!-- Column 1: Keahlian Visual -->
+  <g transform="translate(26, 22)">
+    <rect width="300" height="180" rx="16" fill="#FFFFFF" stroke="#CCE0C6" stroke-width="1.2"/>
+    <rect x="18" y="18" width="146" height="24" rx="12" fill="#DCECD7"/>
+    <text x="91" y="34" text-anchor="middle" fill="#355739" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">KEAHLIAN VISUAL</text>
+
+    <g transform="translate(18, 56)" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#2A4031">
+      <rect x="0" y="0" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="63" y="20" text-anchor="middle">CorelDraw</text>
+
+      <rect x="138" y="0" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="201" y="20" text-anchor="middle">Illustrator</text>
+
+      <rect x="0" y="42" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="63" y="62" text-anchor="middle">Photoshop</text>
+
+      <rect x="138" y="42" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="201" y="62" text-anchor="middle">Alur Cetak</text>
+    </g>
+
+    <text x="18" y="160" fill="#69846D" font-family="'Segoe UI', sans-serif" font-size="11.5">Pijakan visual &amp; produksi harian</text>
+  </g>
+
+  <!-- Column 2: AI & Vibecoding -->
+  <g transform="translate(350, 22)">
+    <rect width="300" height="180" rx="16" fill="#FFFFFF" stroke="#B7D2AF" stroke-width="1.4">
+      <animate attributeName="stroke" values="#B7D2AF;#7CA377;#B7D2AF" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="18" y="18" width="130" height="24" rx="12" fill="#D2E6CC"/>
+    <circle cx="31" cy="30" r="3" fill="#4D8556">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="90" y="34" text-anchor="middle" fill="#2D4E31" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">AI &amp; VIBECODING</text>
+
+    <g transform="translate(18, 56)" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#2A4031">
+      <rect x="0" y="0" width="126" height="32" rx="10" fill="#EBF4E7" stroke="#C5DBC0"/>
+      <text x="63" y="20" text-anchor="middle">Prompt Design</text>
+
+      <rect x="138" y="0" width="126" height="32" rx="10" fill="#EBF4E7" stroke="#C5DBC0"/>
+      <text x="201" y="20" text-anchor="middle">Multi-Agent AI</text>
+
+      <rect x="0" y="42" width="126" height="32" rx="10" fill="#EBF4E7" stroke="#C5DBC0"/>
+      <text x="63" y="62" text-anchor="middle">Rancang Alur</text>
+
+      <rect x="138" y="42" width="126" height="32" rx="10" fill="#EBF4E7" stroke="#C5DBC0"/>
+      <text x="201" y="62" text-anchor="middle">Rakit Cepat</text>
+    </g>
+
+    <text x="18" y="160" fill="#69846D" font-family="'Segoe UI', sans-serif" font-size="11.5">Bahasa sehari-hari → aplikasi nyata</text>
+  </g>
+
+  <!-- Column 3: Hasil Rakitan AI -->
+  <g transform="translate(674, 22)">
+    <rect width="300" height="180" rx="16" fill="#FFFFFF" stroke="#CCE0C6" stroke-width="1.2"/>
+    <rect x="18" y="18" width="146" height="24" rx="12" fill="#E3EFE0"/>
+    <text x="91" y="34" text-anchor="middle" fill="#355739" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="700" letter-spacing="1">HASIL RAKITAN AI</text>
+
+    <g transform="translate(18, 56)" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#2A4031">
+      <rect x="0" y="0" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="63" y="20" text-anchor="middle">Tauri + Rust</text>
+
+      <rect x="138" y="0" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="201" y="20" text-anchor="middle">React + TS</text>
+
+      <rect x="0" y="42" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="63" y="62" text-anchor="middle">Python / Excel</text>
+
+      <rect x="138" y="42" width="126" height="32" rx="10" fill="#F1F7EE" stroke="#CFE1C9"/>
+      <text x="201" y="62" text-anchor="middle">WA Baileys</text>
+    </g>
+
+    <text x="18" y="160" fill="#69846D" font-family="'Segoe UI', sans-serif" font-size="11.5">Yang dirakit AI di bawah arahan saya</text>
+  </g>
+</svg>
