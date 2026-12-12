@@ -1,34 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="100%" fill="none">
-  <defs>
-    <linearGradient id="footer-sage" x1="0" y1="0" x2="1200" y2="132" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F5F9F2"/>
-      <stop offset="50%" stop-color="#EBF3E7"/>
-      <stop offset="100%" stop-color="#DFECDA"/>
-    </linearGradient>
-    <linearGradient id="footer-top" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C8DEC1" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="#84A880" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#C8DEC1" stop-opacity="0.2"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 168" width="100%" fill="none">
+  <rect x="1" y="1" width="1198" height="166" rx="18" fill="#F8FAF6" stroke="#E1ECE0" stroke-width="1.4"/>
 
-  <rect x="1" y="1" width="1198" height="130" rx="20" fill="url(#footer-sage)" stroke="#C2D8BC" stroke-width="1.4"/>
-  <path d="M 80 1.5 H 1120" stroke="url(#footer-top)" stroke-width="2" stroke-linecap="round"/>
+  <rect x="64" y="44" width="1072" height="1" fill="#DCE7D8"/>
 
-  <!-- Gently Swaying Small Botanical Leaf -->
-  <g transform="translate(600, 34)">
-    <g>
-      <animateTransform attributeName="transform" type="rotate" values="-6 0 10; 6 0 10; -6 0 10" dur="5s" repeatCount="indefinite"/>
-      <path d="M 0 12 C -10 2, -8 -10, 0 -14 C 8 -10, 10 2, 0 12 Z" fill="#9AC094" opacity="0.85"/>
-      <path d="M 0 12 L 0 -10" stroke="#4F7552" stroke-width="1.2" stroke-linecap="round"/>
-    </g>
-  </g>
+  <text x="64" y="88" fill="#1C2A20" font-family="Georgia, 'Times New Roman', serif" font-size="19">Find the gap. Build the system. Keep it quiet.</text>
 
-  <text x="600" y="76" text-anchor="middle" fill="#1F3126" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="0.5">
-    Crafted with design sense, curiosity &amp; AI
-  </text>
+  <text x="64" y="118" fill="#41544A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Raga Nur Anggara — designer, systems thinker, AI builder.</text>
 
-  <text x="600" y="103" text-anchor="middle" fill="#556F59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" letter-spacing="1.6">
-    RAGA NUR ANGGARA  ·  @RAGANURANGGARA-NOTDEV  ·  MOJOKERTO, INDONESIA
-  </text>
+  <text x="1136" y="118" text-anchor="end" fill="#7B8F7C" font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="10.5" letter-spacing="1.6">RAGANURANGGARA.IS-A.DEV</text>
+
+  <rect x="64" y="132" width="120" height="1" fill="#5F8461" opacity="0.45">
+    <animate attributeName="opacity" values="0.45;0.12;0.45" dur="8s" repeatCount="indefinite"/>
+  </rect>
 </svg>

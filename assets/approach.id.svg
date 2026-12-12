@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="100%" fill="none">
+  <rect x="1" y="1" width="998" height="328" rx="18" fill="#F8FAF6" stroke="#E1ECE0" stroke-width="1.4"/>
+
+  <g transform="translate(32, 0)">
+    <g font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#7B8F7C" letter-spacing="2.2">
+      <text x="0" y="44">PENDEKATAN</text>
+      <text x="936" y="44" text-anchor="end">EMPAT LANGKAH</text>
+    </g>
+
+    <!-- Row 01 -->
+    <g>
+      <rect x="-16" y="62" width="3" height="54" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0.85;0" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0;0.05;0.2;0.25"/>
+      </rect>
+      <text x="0" y="88" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">01</text>
+      <text x="44" y="88" fill="#1C2A20" font-family="Georgia, serif" font-size="18">Amati alur aslinya</text>
+      <text x="392" y="87" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Ikuti bagaimana pekerjaan benar-benar berjalan, bukan versi di dokumen SOP.</text>
+      <rect x="0" y="104" width="936" height="1" fill="#E4EEE0"/>
+    </g>
+
+    <!-- Row 02 -->
+    <g>
+      <rect x="-16" y="114" width="3" height="54" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0.85;0" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0;0.24;0.4;0.45"/>
+      </rect>
+      <text x="0" y="140" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">02</text>
+      <text x="44" y="140" fill="#1C2A20" font-family="Georgia, serif" font-size="18">Temukan celahnya</text>
+      <text x="392" y="139" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Pisahkan kebisingan dari satu gesekan yang berulang setiap hari.</text>
+      <rect x="0" y="156" width="936" height="1" fill="#E4EEE0"/>
+    </g>
+
+    <!-- Row 03 -->
+    <g>
+      <rect x="-16" y="166" width="3" height="54" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0.85;0" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0;0.44;0.6;0.65"/>
+      </rect>
+      <text x="0" y="192" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">03</text>
+      <text x="44" y="192" fill="#1C2A20" font-family="Georgia, serif" font-size="18">Rancang sistemnya</text>
+      <text x="392" y="191" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Petakan logikanya dengan bahasa sehari-hari: apa pemicunya, apa pemeriksanya.</text>
+      <rect x="0" y="208" width="936" height="1" fill="#E4EEE0"/>
+    </g>
+
+    <!-- Row 04 -->
+    <g>
+      <rect x="-16" y="218" width="3" height="54" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.85;0.85;0" dur="12s" begin="0s" repeatCount="indefinite" keyTimes="0;0.64;0.8;0.85"/>
+      </rect>
+      <text x="0" y="244" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">04</text>
+      <text x="44" y="244" fill="#1C2A20" font-family="Georgia, serif" font-size="18">Rakit, lalu serahkan</text>
+      <text x="392" y="243" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Bangun dengan AI, uji di kasus nyata, dokumentasikan agar bisa dipakai siapa pun.</text>
+      <rect x="0" y="260" width="936" height="1" fill="#DCE7D8"/>
+    </g>
+
+    <text x="0" y="294" fill="#7B8F7C" font-family="'Segoe UI', sans-serif" font-size="12.5" font-style="italic">Tujuannya bukan sistem yang lebih besar — hanya hari yang lebih tenang bagi penggunanya.</text>
+  </g>
+</svg>

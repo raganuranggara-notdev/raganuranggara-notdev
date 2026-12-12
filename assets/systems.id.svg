@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 386" width="100%" fill="none">
+  <rect x="1" y="1" width="998" height="384" rx="18" fill="#F8FAF6" stroke="#E1ECE0" stroke-width="1.4"/>
+
+  <g transform="translate(32, 0)">
+    <g font-family="'Consolas', 'SFMono-Regular', Menlo, monospace" font-size="10.5" fill="#7B8F7C" letter-spacing="2.2">
+      <text x="0" y="44">SISTEM PILIHAN</text>
+      <text x="936" y="44" text-anchor="end">2023 — 2026</text>
+    </g>
+
+    <!-- 01 -->
+    <g>
+      <rect x="-16" y="56" width="3" height="68" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.8;0.8;0" dur="14s" begin="0s" repeatCount="indefinite" keyTimes="0;0.04;0.18;0.22"/>
+      </rect>
+      <text x="0" y="82" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">01</text>
+      <text x="44" y="80" fill="#1C2A20" font-family="Georgia, serif" font-size="19">Otomasi alur dokumen</text>
+      <text x="44" y="101" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Sortir, penamaan, dan validasi ribuan file yang dulu dikerjakan manual satu per satu.</text>
+      <text x="936" y="82" text-anchor="end" fill="#8CA08C" font-family="'Consolas', monospace" font-size="10.5">PYTHON → RUST</text>
+      <rect x="0" y="120" width="936" height="1" fill="#E4EEE0"/>
+    </g>
+
+    <!-- 02 -->
+    <g>
+      <rect x="-16" y="128" width="3" height="68" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.8;0.8;0" dur="14s" begin="0s" repeatCount="indefinite" keyTimes="0;0.22;0.36;0.40"/>
+      </rect>
+      <text x="0" y="154" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">02</text>
+      <text x="44" y="152" fill="#1C2A20" font-family="Georgia, serif" font-size="19">Suite desktop operasional</text>
+      <text x="44" y="173" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Satu ruang kerja yang menggantikan pencarian folder, spreadsheet terpisah, dan chat status.</text>
+      <text x="936" y="154" text-anchor="end" fill="#8CA08C" font-family="'Consolas', monospace" font-size="10.5">TAURI · RUST · REACT</text>
+      <rect x="0" y="192" width="936" height="1" fill="#E4EEE0"/>
+    </g>
+
+    <!-- 03 -->
+    <g>
+      <rect x="-16" y="200" width="3" height="68" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.8;0.8;0" dur="14s" begin="0s" repeatCount="indefinite" keyTimes="0;0.40;0.54;0.58"/>
+      </rect>
+      <text x="0" y="226" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">03</text>
+      <text x="44" y="224" fill="#1C2A20" font-family="Georgia, serif" font-size="19">Lapisan notifikasi</text>
+      <text x="44" y="245" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Update status datang sendiri, jadi tidak ada lagi yang menanyakan "sudah sampai mana?"</text>
+      <text x="936" y="226" text-anchor="end" fill="#8CA08C" font-family="'Consolas', monospace" font-size="10.5">NODE · BAILEYS</text>
+      <rect x="0" y="264" width="936" height="1" fill="#E4EEE0"/>
+    </g>
+
+    <!-- 04 -->
+    <g>
+      <rect x="-16" y="272" width="3" height="68" fill="#5F8461" opacity="0">
+        <animate attributeName="opacity" values="0;0.8;0.8;0" dur="14s" begin="0s" repeatCount="indefinite" keyTimes="0;0.58;0.72;0.76"/>
+      </rect>
+      <text x="0" y="298" fill="#9AAC9A" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.4">04</text>
+      <text x="44" y="296" fill="#1C2A20" font-family="Georgia, serif" font-size="19">Pipeline konten multi-agent</text>
+      <text x="44" y="317" fill="#4B5F52" font-family="'Segoe UI', sans-serif" font-size="12.5">Rangkaian agent spesialis yang mengubah brief jadi visual final, bisa diulang.</text>
+      <text x="936" y="298" text-anchor="end" fill="#8CA08C" font-family="'Consolas', monospace" font-size="10.5">AI AGENTS · SVG</text>
+      <rect x="0" y="336" width="936" height="1" fill="#DCE7D8"/>
+    </g>
+
+    <text x="0" y="366" fill="#7B8F7C" font-family="'Segoe UI', sans-serif" font-size="12" font-style="italic">Detailnya privat — logika dan keputusannya selalu terbuka untuk didiskusikan.</text>
+  </g>
+</svg>

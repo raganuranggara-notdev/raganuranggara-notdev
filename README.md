@@ -1,126 +1,57 @@
 <p align="right">
-  <a href="./README.md">
-    <img src="https://img.shields.io/badge/Language-English-4E6652?style=flat-square&labelColor=DCEBD7&logo=googletranslate&logoColor=3B5642" alt="English Version" />
-  </a>
-  &nbsp;
-  <a href="./README.id.md">
-    <img src="https://img.shields.io/badge/Bahasa-Indonesia-4E6652?style=flat-square&labelColor=E3EFE0&logo=googletranslate&logoColor=3B5642" alt="Versi Indonesia" />
-  </a>
+  <sub><b>English</b> · <a href="./README.id.md">Bahasa Indonesia</a></sub>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/header.svg" width="100%" alt="Raga Nur Anggara" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=500&size=15&duration=3600&pause=1200&color=5A7D58&center=true&vCenter=true&width=760&lines=Graphic+designer+who+builds+real+tools+with+AI;Zero+hand-written+code%2C+100%25+workflow+obsession;Turning+messy+print+operations+into+calm+software" alt="What I do" />
-</p>
+## The short version
+
+I look for the gap before it becomes a problem — the step everyone quietly works around, the file renamed for the fifth time, the one person who holds a whole process together in their head.
+
+Then I design the small system that closes it.
+
+I don't hand-write code. I map the logic in plain language, write the prompts, and build with AI until it works for the people who actually use it.
+
+> Feedback that keeps repeating is usually a system problem, not a people problem.
 
 <p align="center">
-  <a href="https://raganuranggara.is-a.dev">
-    <img src="https://img.shields.io/badge/Portfolio-raganuranggara.is--a.dev-4E6652?style=flat-square&labelColor=E3EFE0&logo=googlechrome&logoColor=3B5642" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:raganuranggara18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20hello-4E6652?style=flat-square&labelColor=E3EFE0&logo=gmail&logoColor=3B5642" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://wa.me/6285731605125">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat-4E6652?style=flat-square&labelColor=E3EFE0&logo=whatsapp&logoColor=3B5642" alt="WhatsApp" />
-  </a>
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/approach.svg" width="100%" alt="Approach" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/divider.svg" width="80%" alt="" />
-</p>
-
-## 🌿 A little about me
-
-I'm **Raga**, a graphic designer based in Mojokerto, Indonesia — happily working inside the printing world at **CV. Teknos Indonesia**, where deadlines are real, files are heavy, and one wrong sheet costs money.
-
-I don't write code line by line. Instead, I **observe how work actually flows**, notice the small repetitive things that quietly drain a team, and then build the tool that removes them — designing the logic, writing the prompts, and iterating with AI until it ships.
-
-That's the whole idea behind **`notdev`** in my handle: I came from design, not from a computer science lecture hall. The software is real anyway.
-
-> *Design sense first. AI as the workshop. Working tools as the output.*
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/divider.svg" width="80%" alt="" />
-</p>
-
-## ✨ How I build
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/vibe-loop.svg" width="100%" alt="How I build without hand-coding" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/divider.svg" width="80%" alt="" />
-</p>
-
-## 🧺 My toolkit, honestly divided
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/toolkit.svg" width="100%" alt="Toolkit" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/divider.svg" width="80%" alt="" />
-</p>
-
-## 🌱 Things I've actually shipped
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/projects-bento.svg" width="100%" alt="Selected work" />
-</p>
-
-<br>
-
-<p align="center">
-  <sub>Most of these live in private repositories because they run inside real production teams.<br>Happy to walk you through the logic and the design decisions anytime.</sub>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/divider.svg" width="80%" alt="" />
-</p>
-
-## ☕ A few soft facts
+## What I'm good at
 
 | | |
 | :-- | :-- |
-| 🎨 **Design roots** | Layout, print production, packaging mockups, and the tiny details clients feel but can't name. |
-| 🤖 **AI as a craft** | Prompt architecture, multi-agent workflows, and patient iteration — not magic buttons. |
-| 📉 **Quiet ambition** | Fewer clicks, fewer mistakes, fewer late nights for the people using what I build. |
-| 🌤️ **Off-screen** | Sketching ideas, collecting calm green palettes, and learning something new every week. |
+| **Opportunity mapping** | Telling which process is worth automating — and which one should be left alone. |
+| **Workflow design** | Turning messy real-world rules into logic a system can actually follow. |
+| **AI-assisted building** | Prompt architecture and multi-agent orchestration, not magic buttons. |
+| **Operational tooling** | Desktop apps, automation scripts, bots, and lightweight dashboards. |
+| **Handover** | Documentation and training, so the system survives after the project ends. |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/divider.svg" width="80%" alt="" />
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/systems.svg" width="100%" alt="Selected systems" />
 </p>
 
-## 🤝 Let's talk
+## Small facts
+
+- **Design roots.** Layout, typography, packaging — trained to notice what people feel but can't name.
+- **Working style.** Observe first, ask twice, build the smallest thing that removes the friction.
+- **Off-screen.** Sketching, collecting calm green palettes, reading how other industries solve the same problem.
+
+## Let's talk
+
+I'm open to collaborations, workflow audits, and conversations about building real systems without a developer background.
 
 <p align="center">
-  Open to design collaborations, workflow automation ideas, and conversations about building software without a developer background.
+  <sub>
+    <a href="https://raganuranggara.is-a.dev">Portfolio</a> &nbsp;·&nbsp;
+    <a href="mailto:raganuranggara18@gmail.com">Email</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/6285731605125">WhatsApp</a>
+  </sub>
 </p>
 
 <p align="center">
-  <a href="https://raganuranggara.is-a.dev">
-    <img src="https://img.shields.io/badge/PORTFOLIO-raganuranggara.is--a.dev-4E6652?style=for-the-badge&labelColor=DCEBD7&logo=googlechrome&logoColor=3B5642" alt="Portfolio" />
-  </a>
-</p>
-<p align="center">
-  <a href="mailto:raganuranggara18@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-raganuranggara18@gmail.com-4E6652?style=for-the-badge&labelColor=E3EFE0&logo=gmail&logoColor=3B5642" alt="Email" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://wa.me/6285731605125">
-    <img src="https://img.shields.io/badge/WHATSAPP-Let's%20chat-4E6652?style=for-the-badge&labelColor=E3EFE0&logo=whatsapp&logoColor=3B5642" alt="WhatsApp" />
-  </a>
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/footer.svg" width="100%" alt="Crafted with design sense, curiosity and AI" />
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/footer.svg" width="100%" alt="Find the gap. Build the system. Keep it quiet." />
 </p>
