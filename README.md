@@ -3,35 +3,32 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/header.svg" width="100%" alt="Raga Nur Anggara" />
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/header.svg" width="100%" alt="Raga Nur Anggara — designer and systems thinker" />
 </p>
 
 ## The short version
 
-I look for the gap before it becomes a problem — the step everyone quietly works around, the file renamed for the fifth time, the one person who holds a whole process together in their head.
+I look for the gap before it becomes a problem — the step everyone quietly works around, the file renamed for the fifth time, the one person holding a whole process in their head.
 
 Then I design the small system that closes it.
 
-I don't hand-write code. I map the logic in plain language, write the prompts, and build with AI until it works for the people who actually use it.
+I don't hand-write code. I map the logic in plain language, write the prompts, and build with AI until it holds up for the people who actually use it.
 
 > Feedback that keeps repeating is usually a system problem, not a people problem.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/approach.svg" width="100%" alt="Approach" />
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/approach.svg" width="100%" alt="Approach: observe, find the gap, design the system, build and hand over" />
 </p>
 
-## What I'm good at
+## What I actually do
 
-| | |
-| :-- | :-- |
-| **Opportunity mapping** | Telling which process is worth automating — and which one should be left alone. |
-| **Workflow design** | Turning messy real-world rules into logic a system can actually follow. |
-| **AI-assisted building** | Prompt architecture and multi-agent orchestration, not magic buttons. |
-| **Operational tooling** | Desktop apps, automation scripts, bots, and lightweight dashboards. |
-| **Handover** | Documentation and training, so the system survives after the project ends. |
+- **Spot the gap** — tell which process is worth automating, and which one should be left alone.
+- **Map the logic** — turn messy real-world rules into something a system can follow.
+- **Build with AI** — prompt architecture and multi-agent orchestration, not magic buttons.
+- **Hand it over** — documentation and training, so the system outlives the project.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/systems.svg" width="100%" alt="Selected systems" />
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/systems.svg" width="100%" alt="Selected systems: problem, system, stack" />
 </p>
 
 ## Small facts
@@ -42,7 +39,7 @@ I don't hand-write code. I map the logic in plain language, write the prompts, a
 
 ## Let's talk
 
-I'm open to collaborations, workflow audits, and conversations about building real systems without a developer background.
+Open to collaborations, workflow audits, and conversations about building real systems without a developer background.
 
 <p align="center">
   <sub>
@@ -53,5 +50,5 @@ I'm open to collaborations, workflow audits, and conversations about building re
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/footer.svg" width="100%" alt="Find the gap. Build the system. Keep it quiet." />
+  <img src="https://raw.githubusercontent.com/raganuranggara-notdev/raganuranggara-notdev/main/assets/footer.svg" width="100%" alt="Find the gap. Build the system." />
 </p>
